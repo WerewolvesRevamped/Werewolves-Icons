@@ -333,6 +333,7 @@ mayor [>15],Extra/Elected/Mayor
 guardian [<=15],Extra/Elected/Guardian
 guardian [>15],Extra/Elected/Guardian
 stock market,Offbrand/Stock Market
+reaper old,Offbrand/Reaper Old
 
 REMOVED ROLES,-
 bear,Unaligned/Killing/Bear
